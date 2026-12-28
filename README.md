@@ -52,6 +52,12 @@ ann at 127.0.0.1:3306, database books
 dial tcp 127.0.0.1:3306: connect: connection refused
 ```
 
+## If something does not work
+
+Open an issue at [go2cs](https://github.com/ritchiecarroll/go2cs/issues/new/choose) with a small program, what it
+prints, and what the same program prints in Go. A fault that the Go module has too belongs to its own project. [Known
+issues](https://go2cs.net/KnownIssues.html) lists what is known, with ways around it.
+
 ## What was tested
 
 Go's own tests of the module, converted to C# and compared test by test with `go test` on linux/amd64 on 2026-12-28,
@@ -100,7 +106,7 @@ and [Limitations](https://go2cs.net/Limitations.html) has the differences in gen
 
 ## Convert it yourself
 
-You need Go 1.26 and the .NET 10 SDK.
+You need the .NET 10 SDK and git. The tool brings the Go it works with.
 
 ```
 dotnet tool install -g go2cs --version 1.26.12.2
@@ -136,15 +142,15 @@ cd src/github.com/go-sql-driver/mysql
 dotnet build github.com.go-sql-driver.mysql.csproj -c Release -p:GoStdLibVersion=1.26.12.2
 ```
 
-The restore takes the `go.*` packages from nuget.org. `-p:GoStdLibVersion=1.26.12.2` pins the go2cs standard-library
-release the package was built against; without it the build takes the newest `1.26.*`.
+This needs the .NET 10 SDK alone. The restore takes the `go.*` packages from nuget.org. `-p:GoStdLibVersion=1.26.12.2`
+pins the go2cs standard-library release the package was built against; without it the build takes the newest `1.26.*`.
 
 ### How it was made
 
 Converted with `go2cs -recurse=nuget -platforms linux/amd64` at go2cs commit `9d02a55758`, against the `go.*` packages
 of release 1.26.12.2. Built and packed with the .NET SDK 10.0.405. The module's Go tests were converted and compared
 at the same commit: `github.com/go-sql-driver/mysql` 397 matched, 0 disclosed. 2 of the matched tests fail in Go as
-well: *What was tested* and *Differences and limits* say why. The package ships that report as `VALIDATION.md`.
+well: *Differences and limits* says why. The package ships that report as `VALIDATION.md`.
 
 ## License and thanks
 
