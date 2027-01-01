@@ -94,9 +94,9 @@ using System.Runtime.CompilerServices;
 [assembly: GoPositionMap("github.com/go-sql-driver/mysql@v1.10.0/buffer.go", "buffer.cs", "ABhEgsyCqIKohJaEmIK6gpSCgpSCppSCgpSmvIKCgq6CgqiCpoKCqKyCgpSugoKUqIKC")]
 [assembly: GoPositionMap("github.com/go-sql-driver/mysql@v1.10.0/collations.go", "collations.cs", "AA8wAJEBygM=")]
 [assembly: GoPositionMap("github.com/go-sql-driver/mysql@v1.10.0/compress.go", "compress.cs", "ABYwgqaUgoKUyqKCgpSCgqaCgriCgoKmgoKCgpSCggAHEILKgqaigoKmgqaigoKUloKCgoKugqaUgoKqgoKogoKClIKmAAUQooKClIKCgpSCloKClIKCmIKCgoK4gIakpqqCgoKCzIKClII=", "26-26:1;29-35:2")]
-[assembly: GoPositionMap("github.com/go-sql-driver/mysql@v1.10.0/conncheck.go", "conncheck.cs", "ABEolIKUgoKUgoKmgoKClLS0tLSUgqY=", "34-48:1")]
+[assembly: GoPositionMap("github.com/go-sql-driver/mysql@v1.10.0/conncheck_dummy.go", "conncheck_dummy.cs", "AA4egg==")]
 [assembly: GoPositionMap("github.com/go-sql-driver/mysql@v1.10.0/connection.go", "connection.cs", "ADdsooKCgoKUgqamgoKCoqamgoKCoqamgoKoioKCurKUgoSClJSCgqaCpqqCgpSmgqaigpSCgpSUgoKUpqSClIKogoLeooKogoKClIK+goKClJSmooKWgoSCprqCgoKCuIKCgqaC3KayggAGEgAKGoKCgpSCgoKCgoKUgoKCgoKUlILGgoaCxoLGhIKCgqbYgsaCgoKCgoLGgoKCgoKCxoLGgoKUgoKUgoKCppS0tLSClMaClIKCgpTGgpTGgpSClNiClNamgpTGgoKCxpSCgpSmooKUgoKWgoKUpoKCgpSoooSCqIKCpoSCqIK4poK2opSClIKCloKClJaCgqiCgoKmgpSClKSkyoKopIKCqIKCgoKUhIK4goaCpqiCgqiCgpS0/KKCpoKUlIKCpqiCgqaAgqSUgoKClIKCuKaigoKmgqaCgoKUgqaCgoKmgpSUpqKCpoKCgqamgsSmgoKCpoKmgoKClJKmooKCpoKUlKaihoKWgpaCloKmgoKmooKCgoKigoLmpsTm3LKC2qKCAAISgoKClIKClIKUgoK4qqKmgg==", "750-767:1")]
-[assembly: GoPositionMap("github.com/go-sql-driver/mysql@v1.10.0/connector.go", "connector.cs", "ABw0gpaCgoKCgoKCooKCgqiAgICAgoKClIKCkJSmgoIABRCiloKCgoKCuu6WgoKCgraClIKCgoKUgqaClJaCgrqCgoKUpJaCgoKmgqiChJKCgoKCpoKCgqiIgqiCgpSCloKCgpSCgoKUlIKogoSClJSCpoKCuoKCgqaqgg==", "45-52:1", "", "", "102:21")]
+[assembly: GoPositionMap("github.com/go-sql-driver/mysql@v1.10.0/connector.go", "connector.cs", "ABw0gpaCgoKCgoKCooKCgqiAgICAgoKClIKCkJSmgoIABRCiloKCgoKCuu6WgoKCgqaClIKCgoKUgqaClJaCgrqCgoKUpJaCgoKmgqiChJKCgoKCpoKCgqiIgqiCgpSCloKCgpSCgoKUlIKogoSClJSCpoKCuoKCgqaqgg==", "45-52:1", "", "", "101:21")]
 [assembly: GoPositionMap("github.com/go-sql-driver/mysql@v1.10.0/driver.go", "driver.cs", "AB1igoKCgpSCloKCgoKUnoIAAhCCgoKUgs6CgrqihoKUqIKCgpQ=", "73-75:1")]
 [assembly: GoPositionMap("github.com/go-sql-driver/mysql@v1.10.0/dsn.go", "dsn.cs", "ACA6goKCACl4gu6oooKCgqaqgoKCuoKCgrqCgoIAAxaCgoKCuIKCgpSCgpSCyqaCgqiCqIKktLSkgqaC2LS0grSCguqCgoK4goKCuIKmpqKCgoKUlIKCrqKWgoKCgpSogoKCgoK6gpaUgoKmgqaCpoKmgqaCpoKmgqaCpoKmgqaCpoKmgqaCpoKmgqaCpoKmgqaCpoKmgqaCqIKCgpSCgriotJiCgoKCloaChoKCgqaUvIKEgoKUlIKmqoKCgpS4goKmuIKmgpSqooCAgICAgoKCqJaCgoKAgMqCgoKAgMqCgoKAgMqCgoKAgMqCgoKAgMqCgoKAgMqCgoKAgMq4toKCgoCAyoKCgoCAyoKCgoCAyoKAlIKCgMqCgoKAgMqCgoKAgMqCgoCAyoKCgMqCgoKAgMqCgoCAlLi4goKAyoKCgpSUgIKUgoKAgJTagoKAxoKCgMqCgoCAlLiCppKAxpCAgKSmgoKU", "117-120:1;125-128:1;133-136:1;147-151:1;479-690:1", "", "140=Set/1/1/1")]
 [assembly: GoPositionMap("github.com/go-sql-driver/mysql@v1.10.0/errors.go", "errors.cs", "ABMogoKCgoKCgoKCgoKMlgAIFpiCgpSCAAgUgoKmpoKClA==")]
@@ -131,7 +131,7 @@ public static partial class mysql_package
     // via declarations below.
 
     // <TypeAccessibility>
-    [GoBoxViews] internal partial struct atomicError {}
+    internal partial struct atomicError {}
     [GoBoxViews] internal partial struct binaryRows {}
     internal partial struct buffer {}
     internal partial struct capabilityFlag {}
@@ -210,7 +210,6 @@ public static partial class mysql_package
     [GoInit] internal static void initᴛᴛimportꓸstrings() => builtin.initPackage(typeof(strings_package));
     [GoInit] internal static void initᴛᴛimportꓸsync() => builtin.initPackage(typeof(sync_package));
     [GoInit] internal static void initᴛᴛimportꓸsyncꓸatomic() => builtin.initPackage(typeof(go.sync.atomic_package));
-    [GoInit] internal static void initᴛᴛimportꓸsyscall() => builtin.initPackage(typeof(syscall_package));
     [GoInit] internal static void initᴛᴛimportꓸtime() => builtin.initPackage(typeof(time_package));
     // </ImportInitializers>
 }
@@ -311,37 +310,37 @@ partial class mysqlᴛmysqlConn {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error sendEncryptedPassword(this ж<mysqlConn> Ꮡmc, slice<byte> seed, ж<rsa.PublicKey> Ꮡpub) => mysql_package.sendEncryptedPassword⁔(Ꮡmc, seed, Ꮡpub);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<byte>, error) auth(this ref mysqlConn mc, slice<byte> authData, @string plugin) => mysql_package.auth⁔(ref mc, authData, plugin);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error handleAuthResult(this ж<mysqlConn> Ꮡmc, slice<byte> oldAuthData, @string plugin) => mysql_package.handleAuthResult⁔(Ꮡmc, oldAuthData, plugin);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void log(this ref mysqlConn mc, params ꓸꓸꓸany vʗp) => mysql_package.log⁔(ref mc, vʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) readWithTimeout(this ref mysqlConn mc, slice<byte> b) => mysql_package.readWithTimeout⁔(ref mc, b);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) writeWithTimeout(this ref mysqlConn mc, slice<byte> b) => mysql_package.writeWithTimeout⁔(ref mc, b);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void log(this ref mysqlConn mc, params ꓸꓸꓸany vʗp) => mysql_package.log⁔(ref mc, vʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint, error) readWithTimeout(this ref mysqlConn mc, slice<byte> b) => mysql_package.readWithTimeout⁔(ref mc, b);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint, error) writeWithTimeout(this ref mysqlConn mc, slice<byte> b) => mysql_package.writeWithTimeout⁔(ref mc, b);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void resetSequence(this ref mysqlConn mc) => mysql_package.resetSequence⁔(ref mc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void syncSequence(this ref mysqlConn mc) => mysql_package.syncSequence⁔(ref mc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error /*err*/ handleParams(this ж<mysqlConn> Ꮡmc) => mysql_package.handleParams⁔(Ꮡmc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error markBadConn(this ref mysqlConn mc, error err) => mysql_package.markBadConn⁔(ref mc, err);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (driver.Tx, error) Begin(this ж<mysqlConn> Ꮡmc) => mysql_package.Begin⁔(Ꮡmc);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (driver.Tx, error) Begin(this ж<mysqlConn> Ꮡmc) => mysql_package.Begin⁔(Ꮡmc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (driver.Tx, error) begin(this ж<mysqlConn> Ꮡmc, bool readOnly) => mysql_package.begin⁔(Ꮡmc, readOnly);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error /*err*/ Close(this ж<mysqlConn> Ꮡmc) => mysql_package.Close⁔(Ꮡmc);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void close(this ж<mysqlConn> Ꮡmc) => mysql_package.close⁔(Ꮡmc);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void cleanup(this ж<mysqlConn> Ꮡmc) => mysql_package.cleanup⁔(Ꮡmc);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void close(this ж<mysqlConn> Ꮡmc) => mysql_package.close⁔(Ꮡmc);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void cleanup(this ж<mysqlConn> Ꮡmc) => mysql_package.cleanup⁔(Ꮡmc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error error(this ж<mysqlConn> Ꮡmc) => mysql_package.error⁔(Ꮡmc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (driver.Stmt, error) Prepare(this ж<mysqlConn> Ꮡmc, @string query) => mysql_package.Prepare⁔(Ꮡmc, query);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (@string, error) interpolateParams(this ж<mysqlConn> Ꮡmc, @string query, slice<driverꓸValue> args) => mysql_package.interpolateParams⁔(Ꮡmc, query, args);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (driver.Result, error) Exec(this ж<mysqlConn> Ꮡmc, @string query, slice<driverꓸValue> args) => mysql_package.Exec⁔(Ꮡmc, query, args);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error exec(this ж<mysqlConn> Ꮡmc, @string query) => mysql_package.exec⁔(Ꮡmc, query);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (driver.Rows, error) Query(this ж<mysqlConn> Ꮡmc, @string query, slice<driverꓸValue> args) => mysql_package.Query⁔(Ꮡmc, query, args);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (driver.Rows, error) Query(this ж<mysqlConn> Ꮡmc, @string query, slice<driverꓸValue> args) => mysql_package.Query⁔(Ꮡmc, query, args);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<textRows>, error) query(this ж<mysqlConn> Ꮡmc, @string query, slice<driverꓸValue> args) => mysql_package.query⁔(Ꮡmc, query, args);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (@string, error) getSystemVar(this ж<mysqlConn> Ꮡmc, @string name) => mysql_package.getSystemVar⁔(Ꮡmc, name);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void cancel(this ж<mysqlConn> Ꮡmc, error err) => mysql_package.cancel⁔(Ꮡmc, err);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void cancel(this ж<mysqlConn> Ꮡmc, error err) => mysql_package.cancel⁔(Ꮡmc, err);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void finish(this ref mysqlConn mc) => mysql_package.finish⁔(ref mc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error /*err*/ Ping(this ж<mysqlConn> Ꮡmc, context.Context ctx) => mysql_package.Ping⁔(Ꮡmc, ctx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (driver.Tx, error) BeginTx(this ж<mysqlConn> Ꮡmc, context.Context ctx, driver.TxOptions opts) => mysql_package.BeginTx⁔(Ꮡmc, ctx, opts);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (driver.Rows, error) QueryContext(this ж<mysqlConn> Ꮡmc, context.Context ctx, @string query, slice<driver.NamedValue> args) => mysql_package.QueryContext⁔(Ꮡmc, ctx, query, args);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (driver.Result, error) ExecContext(this ж<mysqlConn> Ꮡmc, context.Context ctx, @string query, slice<driver.NamedValue> args) => mysql_package.ExecContext⁔(Ꮡmc, ctx, query, args);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (driver.Stmt, error) PrepareContext(this ж<mysqlConn> Ꮡmc, context.Context ctx, @string query) => mysql_package.PrepareContext⁔(Ꮡmc, ctx, query);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error watchCancel(this ж<mysqlConn> Ꮡmc, context.Context ctx) => mysql_package.watchCancel⁔(Ꮡmc, ctx);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void startWatcher(this ж<mysqlConn> Ꮡmc) => mysql_package.startWatcher⁔(Ꮡmc);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error watchCancel(this ж<mysqlConn> Ꮡmc, context.Context ctx) => mysql_package.watchCancel⁔(Ꮡmc, ctx);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void startWatcher(this ж<mysqlConn> Ꮡmc) => mysql_package.startWatcher⁔(Ꮡmc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error /*err*/ CheckNamedValue(this ref mysqlConn mc, ж<driver.NamedValue> Ꮡnv) => mysql_package.CheckNamedValue⁔(ref mc, Ꮡnv);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error ResetSession(this ж<mysqlConn> Ꮡmc, context.Context ctx) => mysql_package.ResetSession⁔(Ꮡmc, ctx);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error ResetSession(this ж<mysqlConn> Ꮡmc, context.Context ctx) => mysql_package.ResetSession⁔(Ꮡmc, ctx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool IsValid(this ж<mysqlConn> Ꮡmc) => mysql_package.IsValid⁔(Ꮡmc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<byte>, error) readNext(this ж<mysqlConn> Ꮡmc, nint n) => mysql_package.readNext⁔(Ꮡmc, n);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<byte>, error) readPacket(this ж<mysqlConn> Ꮡmc) => mysql_package.readPacket⁔(Ꮡmc);
@@ -379,7 +378,7 @@ partial class mysqlᴛmysqlRows {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (bool nullable, bool ok) ColumnTypeNullable(this ref mysqlRows rows, nint i) => mysql_package.ColumnTypeNullable⁔(ref rows, i);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (int64, int64, bool) ColumnTypePrecisionScale(this ref mysqlRows rows, nint i) => mysql_package.ColumnTypePrecisionScale⁔(ref rows, i);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static reflect.Type ColumnTypeScanType(this ref mysqlRows rows, nint i) => mysql_package.ColumnTypeScanType⁔(ref rows, i);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error /*err*/ Close(this ref mysqlRows rows) => mysql_package.Close⁔(ref rows);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error /*err*/ Close(this ref mysqlRows rows) => mysql_package.Close⁔(ref rows);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool /*b*/ HasNextResultSet(this ref mysqlRows rows) => mysql_package.HasNextResultSet⁔(ref rows);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) nextResultSet(this ref mysqlRows rows) => mysql_package.nextResultSet⁔(ref rows);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) nextNotEmptyResultSet(this ref mysqlRows rows) => mysql_package.nextNotEmptyResultSet⁔(ref rows);
@@ -395,7 +394,7 @@ partial class mysqlᴛmysqlStmt {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static driver.ValueConverter ColumnConverter(this ref mysqlStmt stmt, nint idx) => mysql_package.ColumnConverter⁔(ref stmt, idx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error /*err*/ CheckNamedValue(this ref mysqlStmt stmt, ж<driver.NamedValue> Ꮡnv) => mysql_package.CheckNamedValue⁔(ref stmt, Ꮡnv);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (driver.Result, error) Exec(this ref mysqlStmt stmt, slice<driverꓸValue> args) => mysql_package.Exec⁔(ref stmt, args);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (driver.Rows, error) Query(this ref mysqlStmt stmt, slice<driverꓸValue> args) => mysql_package.Query⁔(ref stmt, args);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (driver.Rows, error) Query(this ref mysqlStmt stmt, slice<driverꓸValue> args) => mysql_package.Query⁔(ref stmt, args);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<binaryRows>, error) query(this ref mysqlStmt stmt, slice<driverꓸValue> args) => mysql_package.query⁔(ref stmt, args);
 }
 partial class mysqlᴛmysqlTx {

@@ -30,7 +30,9 @@ internal static void FromP3⁔(/*this*/ ref projLookupTable v, ж<Point> q) {
     ref var tmpP3 = ref heap<Point>(new Point(), out var ᏑtmpP3);
     ref var tmpP1xP1 = ref heap<projP1xP1>(new projP1xP1(), out var ᏑtmpP1xP1);
     for (nint i = 0; i < 7; i++) {
-        Ꮡ(v.points, i + 1).FromP3(ᏑtmpP3.fromP1xP1(ᏑtmpP1xP1.Add(q, Ꮡ(v.points, i))));
+        var evalᴛ1 = ᏑtmpP1xP1.Add(q, Ꮡ(v.points, i));
+        var evalᴛ2 = ᏑtmpP3.fromP1xP1(evalᴛ1);
+        Ꮡ(v.points, i + 1).FromP3(evalᴛ2);
     }
 }
 
@@ -39,7 +41,9 @@ internal static void FromP3⁔(/*this*/ ref affineLookupTable v, ж<Point> q) {
     ref var tmpP3 = ref heap<Point>(new Point(), out var ᏑtmpP3);
     ref var tmpP1xP1 = ref heap<projP1xP1>(new projP1xP1(), out var ᏑtmpP1xP1);
     for (nint i = 0; i < 7; i++) {
-        Ꮡ(v.points, i + 1).FromP3(ᏑtmpP3.fromP1xP1(ᏑtmpP1xP1.AddAffine(q, Ꮡ(v.points, i))));
+        var evalᴛ1 = ᏑtmpP1xP1.AddAffine(q, Ꮡ(v.points, i));
+        var evalᴛ2 = ᏑtmpP3.fromP1xP1(evalᴛ1);
+        Ꮡ(v.points, i + 1).FromP3(evalᴛ2);
     }
 }
 
@@ -50,7 +54,9 @@ internal static void FromP3⁔(/*this*/ ref nafLookupTable5 v, ж<Point> q) {
     ref var tmpP3 = ref heap<Point>(new Point(), out var ᏑtmpP3);
     ref var tmpP1xP1 = ref heap<projP1xP1>(new projP1xP1(), out var ᏑtmpP1xP1);
     for (nint i = 0; i < 7; i++) {
-        Ꮡ(v.points, i + 1).FromP3(ᏑtmpP3.fromP1xP1(ᏑtmpP1xP1.Add(Ꮡq2, Ꮡ(v.points, i))));
+        var evalᴛ1 = ᏑtmpP1xP1.Add(Ꮡq2, Ꮡ(v.points, i));
+        var evalᴛ2 = ᏑtmpP3.fromP1xP1(evalᴛ1);
+        Ꮡ(v.points, i + 1).FromP3(evalᴛ2);
     }
 }
 
@@ -61,7 +67,9 @@ internal static void FromP3⁔(/*this*/ ref nafLookupTable8 v, ж<Point> q) {
     ref var tmpP3 = ref heap<Point>(new Point(), out var ᏑtmpP3);
     ref var tmpP1xP1 = ref heap<projP1xP1>(new projP1xP1(), out var ᏑtmpP1xP1);
     for (nint i = 0; i < 63; i++) {
-        Ꮡ(v.points, i + 1).FromP3(ᏑtmpP3.fromP1xP1(ᏑtmpP1xP1.AddAffine(Ꮡq2, Ꮡ(v.points, i))));
+        var evalᴛ1 = ᏑtmpP1xP1.AddAffine(Ꮡq2, Ꮡ(v.points, i));
+        var evalᴛ2 = ᏑtmpP3.fromP1xP1(evalᴛ1);
+        Ꮡ(v.points, i + 1).FromP3(evalᴛ2);
     }
 }
 

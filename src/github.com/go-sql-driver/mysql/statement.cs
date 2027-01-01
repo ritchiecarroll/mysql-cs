@@ -27,7 +27,7 @@ partial struct mysqlStmt {
 }
 
 internal static error Close⁔(/*this*/ ref mysqlStmt stmt) {
-    if (stmt.mc == nil || stmt.mc.Ꮡclosed.Load()) {
+    if (stmt.mc == nil || stmt.mc.closed.Load()) {
         return default;
     }
 
@@ -53,7 +53,7 @@ internal static error /*err*/ CheckNamedValue⁔(/*this*/ ref mysqlStmt stmt, ж
 }
 
 internal static (driver.Result, error) Exec⁔(/*this*/ ref mysqlStmt stmt, slice<driverꓸValue> args) {
-    if (stmt.mc.Ꮡclosed.Load()) {
+    if (stmt.mc.closed.Load()) {
         return (default, driver.ErrBadConn);
     }
     var err = stmt.writeExecutePacket(args);
@@ -99,7 +99,7 @@ internal static partial (driver.Rows, error) Query⁔(/*this*/ ref mysqlStmt stm
 }
 
 internal static (ж<binaryRows>, error) query⁔(/*this*/ ref mysqlStmt stmt, slice<driverꓸValue> args) {
-    if (stmt.mc.Ꮡclosed.Load()) {
+    if (stmt.mc.closed.Load()) {
         return (default, driver.ErrBadConn);
     }
     var err = stmt.writeExecutePacket(args);

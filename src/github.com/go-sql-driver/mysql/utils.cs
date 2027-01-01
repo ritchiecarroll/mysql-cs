@@ -687,11 +687,11 @@ partial struct atomicError {
 }
 
 internal static void Set⁔(/*this*/ ж<atomicError> Ꮡae, error value) {
-    Ꮡae.Ꮡvalue.Store(value);
+    Ꮡae.value.Store(value);
 }
 
 internal static error Value⁔(/*this*/ ж<atomicError> Ꮡae) {
-    var v = Ꮡae.Ꮡvalue.Load(); if (v != nil) {
+    var v = Ꮡae.value.Load(); if (v != nil) {
         return v._<error>();
     }
     return default;

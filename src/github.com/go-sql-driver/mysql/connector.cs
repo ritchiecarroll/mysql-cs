@@ -98,8 +98,7 @@ internal static (driver.Conn, error) Connect⁔(/*this*/ ж<connector> Ꮡc, con
     if (mc.cfg.Timeout > 0) {
         context.CancelFunc cancel = default;
         (dctx, cancel) = context.WithTimeout(ctx, c.cfg.Timeout);
-        var cancelʗ1 = cancel;
-        defer(() => cancelʗ1(), ref ᒐ);
+        defer(ᴛ0 => ᴛ0(), cancel, ref ᒐ);
     }
 
     if (c.cfg.DialFunc != nil) {

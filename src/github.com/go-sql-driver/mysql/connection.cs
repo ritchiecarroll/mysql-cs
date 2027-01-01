@@ -144,7 +144,7 @@ internal static partial (driver.Tx, error) Begin⁔(/*this*/ ж<mysqlConn> Ꮡmc
 internal static (driver.Tx, error) begin⁔(/*this*/ ж<mysqlConn> Ꮡmc, bool readOnly) {
     ref var mc = ref Ꮡmc.DerefOrNull();
 
-    if (Ꮡmc.Ꮡclosed.Load()) {
+    if (Ꮡmc.closed.Load()) {
         return (default, driver.ErrBadConn);
     }
     @string q = default;
@@ -163,7 +163,7 @@ internal static (driver.Tx, error) begin⁔(/*this*/ ж<mysqlConn> Ꮡmc, bool r
 internal static error /*err*/ Close⁔(/*this*/ ж<mysqlConn> Ꮡmc) {
     error err = default;
 
-    if (!Ꮡmc.Ꮡclosed.Load()) {
+    if (!Ꮡmc.closed.Load()) {
         err = Ꮡmc.writeCommandPacket(comQuit);
     }
     Ꮡmc.close();
@@ -181,7 +181,7 @@ internal static readonly object closingConnectionˢ = (@string)"closing connecti
 internal static partial void cleanup⁔(/*this*/ ж<mysqlConn> Ꮡmc) {
     ref var mc = ref Ꮡmc.DerefOrNull();
 
-    if (Ꮡmc.Ꮡclosed.Swap(true)) {
+    if (Ꮡmc.closed.Swap(true)) {
         return;
     }
 
@@ -196,7 +196,7 @@ internal static partial void cleanup⁔(/*this*/ ж<mysqlConn> Ꮡmc) {
 }
 
 internal static error error⁔(/*this*/ ж<mysqlConn> Ꮡmc) {
-    if (Ꮡmc.Ꮡclosed.Load()) {
+    if (Ꮡmc.closed.Load()) {
         var err = Ꮡmc.Ꮡcanceled.Value(); if (err != nil) {
             return err;
         }
@@ -208,7 +208,7 @@ internal static error error⁔(/*this*/ ж<mysqlConn> Ꮡmc) {
 internal static (driver.Stmt, error) Prepare⁔(/*this*/ ж<mysqlConn> Ꮡmc, @string query) {
     ref var mc = ref Ꮡmc.DerefOrNull();
 
-    if (Ꮡmc.Ꮡclosed.Load()) {
+    if (Ꮡmc.closed.Load()) {
         return (default, driver.ErrBadConn);
     }
     var err = Ꮡmc.writeCommandPacketStr(comStmtPrepare, query);
@@ -466,7 +466,7 @@ internal static (@string, error) interpolateParams⁔(/*this*/ ж<mysqlConn> Ꮡ
 internal static (driver.Result, error) Exec⁔(/*this*/ ж<mysqlConn> Ꮡmc, @string query, slice<driverꓸValue> args) {
     ref var mc = ref Ꮡmc.DerefOrNull();
 
-    if (Ꮡmc.Ꮡclosed.Load()) {
+    if (Ꮡmc.closed.Load()) {
         return (default, driver.ErrBadConn);
     }
     if (len(args) != 0) {
@@ -524,7 +524,7 @@ internal static (ж<textRows>, error) query⁔(/*this*/ ж<mysqlConn> Ꮡmc, @st
 
     var handleOk = Ꮡmc.clearResult();
 
-    if (Ꮡmc.Ꮡclosed.Load()) {
+    if (Ꮡmc.closed.Load()) {
         return (default, driver.ErrBadConn);
     }
     if (len(args) != 0) {
@@ -622,7 +622,7 @@ internal static void finish⁔(/*this*/ ref mysqlConn mc) {
 internal static error /*err*/ Ping⁔(/*this*/ ж<mysqlConn> Ꮡmc, context.Context ctx) { error err = default; GoFrame ᒐ = default; try {
     ref var mc = ref Ꮡmc.DerefOrNull();
 
-    if (Ꮡmc.Ꮡclosed.Load()) {
+    if (Ꮡmc.closed.Load()) {
         err = driver.ErrBadConn; goto ᒐdone;
     }
 
@@ -640,7 +640,7 @@ internal static error /*err*/ Ping⁔(/*this*/ ж<mysqlConn> Ꮡmc, context.Cont
 } catch (Exception ᒐe) when (ᒐ.Is(ᒐe)) { ᒐ.Capture(); } finally { ᒐ.Run(); } ᒐdone: return err; }
 
 internal static (driver.Tx, error) BeginTx⁔(/*this*/ ж<mysqlConn> Ꮡmc, context.Context ctx, driver.TxOptions opts) { GoFrame ᒐ = default; bool ᒐd1 = false; try {
-    if (Ꮡmc.Ꮡclosed.Load()) {
+    if (Ꮡmc.closed.Load()) {
         return (default, driver.ErrBadConn);
     }
 
@@ -837,7 +837,7 @@ internal static readonly object closingBadIdleConnectionˢ = (@string)"closing b
 internal static partial error ResetSession⁔(/*this*/ ж<mysqlConn> Ꮡmc, context.Context ctx) {
     ref var mc = ref Ꮡmc.DerefOrNull();
 
-    if (Ꮡmc.Ꮡclosed.Load() || mc.buf.busy()) {
+    if (Ꮡmc.closed.Load() || mc.buf.busy()) {
         return driver.ErrBadConn;
     }
 
@@ -865,7 +865,7 @@ internal static partial error ResetSession⁔(/*this*/ ж<mysqlConn> Ꮡmc, cont
 internal static bool IsValid⁔(/*this*/ ж<mysqlConn> Ꮡmc) {
     ref var mc = ref Ꮡmc.DerefOrNull();
 
-    return !Ꮡmc.Ꮡclosed.Load() && !mc.buf.busy();
+    return !Ꮡmc.closed.Load() && !mc.buf.busy();
 }
 
 internal static driver.SessionResetter _ᴛ1ʗ = new mysqlConnжSessionResetter(Ꮡ(new mysqlConn()));

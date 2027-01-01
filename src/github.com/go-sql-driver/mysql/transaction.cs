@@ -22,7 +22,7 @@ internal static error /*err*/ Commit⁔(/*this*/ ref mysqlTx tx) {
     if (tx.mc == nil) {
         return ErrInvalidConn;
     }
-    if (tx.mc.Ꮡclosed.Load()) {
+    if (tx.mc.closed.Load()) {
         err = tx.mc.error();
         if (err == nil) {
             err = ErrInvalidConn;
@@ -40,7 +40,7 @@ internal static error /*err*/ Rollback⁔(/*this*/ ref mysqlTx tx) {
     if (tx.mc == nil) {
         return ErrInvalidConn;
     }
-    if (tx.mc.Ꮡclosed.Load()) {
+    if (tx.mc.closed.Load()) {
         err = tx.mc.error();
         if (err == nil) {
             err = ErrInvalidConn;
